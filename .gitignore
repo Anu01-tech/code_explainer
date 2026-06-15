@@ -1,0 +1,6 @@
+echo venv/ >> .gitignore
+echo .env >> .gitignore
+echo __pycache__/ >> .gitignore
+git add .
+git commit -m "Initial commit: AI Code Explainer"
+git push -u origin main
