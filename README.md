@@ -50,3 +50,47 @@ code_explainer/
 ├── .env # API keys (not committed)
 ├── .gitignore # Files excluded from git
 └── README.md # Project documentation
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Python 3.11 or higher
+- Groq API key ([Get one here](https://console.groq.com))
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Anu01-tech/code_explainer.git
+   cd code_explainer
+   Create and activate virtual environment
+
+bash
+python -m venv venv
+
+# Windows
+venv\Scripts\activate
+
+# Mac/Linux
+source venv/bin/activate
+Install dependencies
+
+bash
+pip install -r requirements.txt
+Set up environment variables
+
+Create a .env file in the root directory
+
+Add your Groq API key:
+
+text
+GROQ_API_KEY=your_groq_api_key_here
+Run the application
+
+bash
+python app.py
+Open your browser and navigate to http://localhost:5000
+
+
+
+
