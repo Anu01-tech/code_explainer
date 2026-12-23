@@ -1,96 +1,142 @@
 # 🤖 AI Code Explainer
 
-An intelligent web application that uses Groq's Llama 3.3 LLM to explain code snippets in simple, beginner-friendly language.
-
----
+An AI-powered web application that explains code snippets in simple, beginner-friendly language using Large Language Models (LLMs).
 
 ## 📋 Problem Statement
 
-**The Problem:**  
-New programmers and non-technical stakeholders often struggle to understand what a piece of code does. Reading raw code can be intimidating, especially when encountering unfamiliar syntax, functions, or logic structures.
+**The Problem**
 
-**The Solution:**  
-AI Code Explainer bridges this gap by leveraging Large Language Models (LLMs) to translate any code snippet into plain English explanations. Users can paste any code — Python, JavaScript, HTML, etc. — and receive an instant, human-readable explanation of what the code does and how it works.
+New programmers and non-technical stakeholders often struggle to understand what a piece of code does. Reading raw code can be intimidating, especially when encountering unfamiliar syntax, functions, or programming concepts.
 
-**Target Users:**
+**The Solution**
+
+AI Code Explainer bridges this gap by using Large Language Models to translate code into clear, human-readable explanations.
+
+Users can paste code snippets from different programming languages and receive explanations covering what the code does, how it works, potential errors, and important programming concepts.
+
+### 🎯 Target Users
+
 - Beginner programmers learning to code
 - Technical interview candidates reviewing code
-- Non-technical team members reviewing pull requests
 - Students studying computer science concepts
-
----
+- Developers who want to understand unfamiliar code
 
 ## ✨ Features
 
-- 🔍 **Instant Code Explanation** – Paste any code and get an AI-generated explanation
-- 🌐 **Language Agnostic** – Works with Python, JavaScript, Java, C++, HTML, and more
-- 🚀 **Fast Response** – Powered by Groq's high-speed inference
-- 💻 **Simple Web Interface** – Clean, user-friendly design
-- 🔒 **Secure** – API keys stored securely in environment variables
-
----
+- 🔍 **Instant Code Explanation** – Get AI-generated explanations of submitted code.
+- 🌐 **Multi-language Support** – Analyze code written in Python, JavaScript, Java, C++, and other languages.
+- 📖 **Step-by-step Explanation** – Understand the logic behind each section of code.
+- 🐛 **Error Identification** – Identify potential syntax, logical, and runtime errors.
+- 💡 **Beginner-friendly Learning** – Understand programming concepts through simple explanations and examples.
+- 🚀 **Fast AI Responses** – Powered by Groq inference.
+- 🔒 **API Key Protection** – Uses environment variables to keep API credentials out of source code.
 
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
-|------------|---------|
-| **Python 3.11+** | Backend programming language |
-| **Flask** | Web framework for routing and templating |
-| **Groq API** | Llama 3.3 70B model for code explanation |
-| **python-dotenv** | Environment variable management |
-| **Git** | Version control |
-
----
+|---|---|
+| Python | Backend programming |
+| Flask | Web framework |
+| Groq API | AI-powered code analysis |
+| Python-dotenv | Environment variable management |
+| Markdown | Formatting AI-generated explanations |
+| Bleach | HTML sanitization |
+| Git & GitHub | Version control |
 
 ## 📁 Project Structure
 
+```text
 code_explainer/
-├── app.py # Main Flask application
-├── requirements.txt # Python dependencies
-├── .env # API keys (not committed)
-├── .gitignore # Files excluded from git
-└── README.md # Project documentation
+│
+├── app.py
+├── requirements.txt
+├── .env                 # Local API credentials (not committed)
+├── .gitignore
+└── README.md
+```
+
 ## 🚀 Getting Started
 
 ### Prerequisites
 
 - Python 3.11 or higher
-- Groq API key ([Get one here](https://console.groq.com))
+- A Groq API key ([Get one here](https://console.groq.com/))
+- Git
 
-### Installation
+### 1. Clone the repository
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/Anu01-tech/code_explainer.git
-   cd code_explainer
-   Create and activate virtual environment
+```bash
+git clone https://github.com/Anu01-tech/code_explainer.git
+cd code_explainer
+```
 
-bash
+### 2. Create a virtual environment
+
+```bash
 python -m venv venv
+```
 
-# Windows
+### 3. Activate the virtual environment
+
+**Windows:**
+
+```bash
 venv\Scripts\activate
+```
 
-# Mac/Linux
+**Mac/Linux:**
+
+```bash
 source venv/bin/activate
-Install dependencies
+```
 
-bash
+### 4. Install dependencies
+
+```bash
 pip install -r requirements.txt
-Set up environment variables
+```
 
-Create a .env file in the root directory
+### 5. Configure environment variables
+
+Create a `.env` file in the root project directory.
 
 Add your Groq API key:
 
-text
+```env
 GROQ_API_KEY=your_groq_api_key_here
-Run the application
+```
 
-bash
+**Note:** Never upload your `.env` file or expose your API key publicly.
+
+### 6. Run the application
+
+```bash
 python app.py
-Open your browser and navigate to http://localhost:5000
+```
 
+### 7. Open the application
 
+Navigate to:
 
+http://localhost:5000
 
+## 🔐 Security
+
+- API credentials are managed through environment variables.
+- User-submitted code is analyzed as text and is not executed by the application.
+- AI-generated HTML is sanitized before being displayed.
+
+## 🚧 Future Improvements
+
+- Deploy the application to a cloud platform.
+- Improve explanation accuracy across programming languages.
+- Add more interactive learning features.
+- Enhance the user interface and user experience.
+
+## 👩‍💻 Author
+
+**Anugraha PJ**
+
+B.Tech – Computer Science and Engineering (Artificial Intelligence & Machine Learning)
+
+[GitHub](https://github.com/Anu01-tech) | [LinkedIn](https://www.linkedin.com/in/anugraha-p-j/)
