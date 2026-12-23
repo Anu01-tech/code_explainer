@@ -1,3 +1,5 @@
+Flask
 groq
-flask
 python-dotenv
+Markdown
+bleach
